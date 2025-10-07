@@ -1,0 +1,428 @@
+/* ================== General Styles ================== */
+
+body {
+    font-family: "Roboto", sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+}
+
+.clear {
+    clear: both;
+}
+
+div img {
+    width: 100%;
+}
+
+h1 {
+    font-size: 60px;
+}
+
+p {
+    color: rgb(106, 105, 105);
+}
+
+/* ================== Transform Your Body at FitCore Gym ================== */
+
+.transform-your-body-at-fitCore-gym {
+    padding: 50px 20px 30px 30px;
+}
+
+.transform-your-body-at-fitCore-gym img {
+    width: 35%;
+    border-radius: 15px;
+    float: right;
+}
+
+.transform-your-body-at-fitCore-gym p {
+    font-size: 22px;
+}
+
+.transform-your-body-at-fitCore-gym button {
+    padding: 20px 35px;
+    border-radius: 10px;
+    margin: 1vh;
+    font-size: large;
+}
+
+.staj {
+    background-color: black;
+    color: white;
+    border-width: 0;
+}
+
+.lm {
+    background-color: white;
+    border: rgb(199, 199, 199) 2px solid;
+    color: rgb(54, 54, 54);
+}
+
+/* ================== Why Choose FitCore Gym ================== */
+
+.why-choose-fitCore-gym {
+    margin-top: 10%;
+}
+
+.text-1 {
+    text-align: center;
+}
+
+.text-1 h2 {
+    font-size: 40px;
+}
+
+.text-1 p {
+    font-size: 20px;
+}
+
+.cards {
+    width: 100%;
+    padding: 20px;
+    font-size: larger;
+}
+
+.cards img {
+    width: 20%;
+    float: none;
+    border-radius: 15px;
+}
+
+.card {
+    width: 25%;
+    text-align: center;
+    float: left;
+    margin: 15px;
+    padding: 30px;
+    border-radius: 20px;
+    height: 35vh;
+}
+
+.card-1 {
+    background-color: rgb(227, 238, 255);
+    border: rgb(212, 232, 255) 2px solid;
+}
+
+.card-2 {
+    background-color: rgb(221, 250, 237);
+    border: rgb(201, 252, 226) 2px solid;
+}
+
+.card-3 {
+    background-color: rgb(240, 226, 255);
+    border: rgb(233, 215, 255) 2px solid;
+}
+
+/* ================== More Than Just a Gym ================== */
+
+.more-than-just-a-gym {
+    margin-top: 5%;
+    margin-left: 35px;
+}
+
+.more-than-just-a-gym p {
+    font-size: 19px;
+}
+
+.more-than-just-a-gym img {
+    width: 50%;
+    float: left;
+    margin-right: 50px;
+    border-radius: 15px;
+}
+
+.group {
+    border-left: 4px solid black;
+    padding-left: 10px;
+}
+
+/* ================== What Our Members Say ================== */
+
+.bg-color {
+    background-color: rgb(249, 250, 251);
+    margin-top: 5%;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.box-1 {
+    background-color: rgb(242, 248, 255);
+    border: rgb(212, 232, 255) 2px solid;
+}
+
+.box-2 {
+    background-color: rgb(236, 248, 242);
+    border: rgb(201, 252, 226) 2px solid;
+}
+
+.box-3 {
+    background-color: rgb(242, 232, 254);
+    border: rgb(233, 215, 255) 2px solid;
+}
+
+.box-img {
+    width: 25%;
+    border-radius: 50px;
+    float: left;
+    margin-right: 15px;
+}
+
+.box {
+    width: 25%;
+    text-align: left;
+    float: left;
+    margin: 15px;
+    padding: 30px;
+    border-radius: 20px;
+}
+
+.block {
+    margin: 0 0 0 10px;
+    padding: 0 20px 10px 0;
+}
+
+.l-box h4 {
+    margin-top: 0;
+    margin-bottom: 4px;
+    font-size: 20px;
+}
+
+.l-box p {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.l-box {
+    padding-top: 10px;
+}
+
+/* ================== Info ================== */
+
+.info {
+    margin: 5% auto;
+    border: rgb(220, 235, 255) 1px solid;
+    background-color: rgb(239, 244, 252);
+    border-radius: 20px;
+    width: 95%;
+    padding: 10px;
+}
+
+.infos {
+    width: 25%;
+    float: left;
+    text-align: center;
+}
+
+.infos h3 {
+    font-size: 35px;
+}
+
+/* ================== Ready to Start Your Fitness Journey?/Form ================== */
+
+.form-bg-color {
+    border-radius: 20px;
+    background-color: rgb(249, 250, 251);
+    margin-top: 5%;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.position {
+    margin-left: 15%;
+    margin-right: 15%;
+}
+
+.names {
+    width: 100%;
+    margin: 20px;
+}
+
+.f-width {
+    width: 46%;
+}
+
+.l-width {
+    width: 49%;
+}
+
+.name {
+    float: left;
+    font-size: 20px;
+}
+
+.name label {
+    display: block;
+    margin-bottom: 7px;
+    text-align: left;
+    margin-left: 33px;
+}
+
+.name input {
+    width: 90%;
+    padding: 20px;
+    border: rgb(199, 199, 199) 1px solid;
+    border-radius: 10px;
+    text-align: left;
+    margin-left: 32px;
+    padding: 25px;
+    background-color: rgb(249, 250, 251);
+}
+
+data {
+    padding-left: 80px;
+}
+
+.data label {
+    display: block;
+    margin-bottom: 7px;
+    font-size: 20px;
+    margin-left: 50px;
+}
+
+.data input {
+    width: 90%;
+    padding: 25px;
+    border: rgb(199, 199, 199) 1px solid;
+    border-radius: 10px;
+    margin-left: 50px;
+    margin-bottom: 15px;
+    background-color: rgb(249, 250, 251);
+}
+
+select {
+    width: 90%;
+    padding: 25px;
+    border: rgb(199, 199, 199) 1px solid;
+    border-radius: 10px;
+    margin-left: 50px;
+    margin-bottom: 15px;
+    font-size: 17px;
+    background-color: rgb(249, 250, 251);
+}
+
+option {
+    font-size: 17px;
+}
+
+.goal input {
+    padding-bottom: 50px;
+    background-color: rgb(249, 250, 251);
+}
+
+::placeholder {
+    font-size: 17px;
+}
+
+.join-fitCore-today {
+    width: 90%;
+    padding: 25px;
+    border-radius: 10px;
+    margin-left: 50px;
+    margin-bottom: 15px;
+    background-color: black;
+    color: white;
+    border-width: 0;
+    text-align: center;
+    font-size: 20px;
+}
+
+.data p {
+    text-align: center;
+}
+
+.ready-to-start-your-fitness-journey {
+    margin-bottom: 80px;
+}
+
+/* ================== Footer ================== */
+
+.footer {
+    background-color: rgb(16, 24, 40);
+    padding-top: 50px;
+    padding-bottom: 90px;
+}
+
+.footer h3 {
+    font-size: 30px;
+}
+
+.footer h4 {
+    font-size: 18px;
+}
+
+.color-1 {
+    color: white;
+}
+
+.color-2 {
+    color: rgb(153, 161, 175);
+}
+
+a {
+    text-decoration: none;
+    color: rgb(153, 161, 175);
+    margin-right: 10px;
+}
+
+ul {
+    list-style-type: none;
+    padding-left: 0;
+    margin: 0;
+}
+
+li {
+    padding-bottom: 20px;
+}
+
+.footer-content {
+    width: 100%;
+}
+
+.footer-about {
+    width: 40%;
+    float: left;
+    padding-left: 35px;
+}
+
+.footer-links {
+    width: 20%;
+    float: left;
+    padding-left: 70px;
+}
+
+.footer-contact {
+    width: 20%;
+    float: left;
+    padding-left: 90px;
+}
+
+.footer-contact span {
+    font-size: 16px;
+    display: block;
+    margin: 10px 0 10px 0;
+}
+
+.border {
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-bottom: rgb(106, 114, 130) 1px solid;
+}
+
+.copyright {
+    padding-top: 50px;
+    padding-left: 10px;
+    font-size: 13px;
+    margin: 0;
+    float: left;
+}
+
+.legal-links {
+    float: right;
+    padding-left: 20px;
+    padding-top: 50px;
+    font-size: 13px;
+}
