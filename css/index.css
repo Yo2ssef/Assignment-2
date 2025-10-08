@@ -19,12 +19,21 @@ div img {
     width: 100%;
 }
 
-h1 {
-    font-size: 60px;
-}
 
 p {
     color: rgb(106, 105, 105);
+}
+
+.center {
+    text-align: center;
+}
+
+.center h2 {
+    font-size: 40px;
+}
+
+.center p {
+    font-size: 20px;
 }
 
 /* ================== Transform Your Body at FitCore Gym ================== */
@@ -37,6 +46,10 @@ p {
     width: 35%;
     border-radius: 15px;
     float: right;
+}
+
+h1 {
+    font-size: 60px;
 }
 
 .transform-your-body-at-fitCore-gym p {
@@ -68,17 +81,6 @@ p {
     margin-top: 10%;
 }
 
-.text-1 {
-    text-align: center;
-}
-
-.text-1 h2 {
-    font-size: 40px;
-}
-
-.text-1 p {
-    font-size: 20px;
-}
 
 .cards {
     width: 100%;
